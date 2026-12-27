@@ -1,6 +1,6 @@
 # Memocode
 
-> Part of Memocode.
+> Coming soon, Q1, 2027. Part of Memocode.
 
 ---
 
@@ -10,6 +10,4 @@ API
 
 # Coming soon
 
-Part of Memocode.
-
-LAUNCH January 1, 2027
+Coming soon, Q1, 2027. Part of Memocode.

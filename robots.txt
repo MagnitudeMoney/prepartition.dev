@@ -1,4 +1,4 @@
-# Every crawler is welcome, AI crawlers by name (IIN-50).
+# Every crawler is welcome, AI crawlers by name.
 User-agent: *
 Allow: /
 
